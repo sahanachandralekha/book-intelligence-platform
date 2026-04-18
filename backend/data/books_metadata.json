@@ -1,0 +1,32 @@
+[
+  {
+    "book_id": 1,
+    "book_title": "Foundation",
+    "chunk": "Foundation is cataloged on Open Library.",
+    "signature": "1:Foundation:Isaac Asimov:Foundation is cataloged on Open Library.:Foundation is cataloged on Open Library."
+  },
+  {
+    "book_id": 2,
+    "book_title": "Ficciones",
+    "chunk": "Ficciones is cataloged on Open Library.",
+    "signature": "2:Ficciones:Jorge Luis Borges:Ficciones is cataloged on Open Library.:Ficciones is cataloged on Open Library."
+  },
+  {
+    "book_id": 3,
+    "book_title": "Dracula",
+    "chunk": "Dracula is cataloged on Open Library.",
+    "signature": "3:Dracula:Bram Stoker:Dracula is cataloged on Open Library.:Dracula is cataloged on Open Library."
+  },
+  {
+    "book_id": 4,
+    "book_title": "The Mysterious Affair at Styles",
+    "chunk": "The Mysterious Affair at Styles is cataloged on Open Library.",
+    "signature": "4:The Mysterious Affair at Styles:Agatha Christie:The Mysterious Affair at Styles is cataloged on Open Library.:The Mysterious Affair at Styles is cataloged on Open Library."
+  },
+  {
+    "book_id": 5,
+    "book_title": "Beloved",
+    "chunk": "Beloved is cataloged on Open Library.",
+    "signature": "5:Beloved:Toni Morrison:Beloved is cataloged on Open Library.:Beloved is cataloged on Open Library."
+  }
+]
